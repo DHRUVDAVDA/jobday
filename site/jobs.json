@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-17T19:43:52.315Z",
+  "generatedAt": "2026-12-17T19:57:33.882Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -62,9 +62,10 @@
       "url": "https://job-boards.greenhouse.io/bitgo/jobs/8931487002",
       "location": "Toronto, Ontario, Canada",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:43:52.315Z",
       "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS/Android, performance, automated testing. Open the original listing for the full job description and requirements.",
+      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, testing, performance. Open the original listing for the full job description and requirements.",
       "email": null
     },
     {
@@ -75,9 +76,10 @@
       "url": "https://job-boards.greenhouse.io/techgrovebybanyansoftware/jobs/5319908007",
       "location": "Bengaluru, India",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:43:52.315Z",
       "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS/Android, performance, automated testing. Open the original listing for the full job description and requirements.",
+      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, performance. Open the original listing for the full job description and requirements.",
       "email": null
     },
     {
@@ -88,9 +90,10 @@
       "url": "https://job-boards.greenhouse.io/skillzinc/jobs/8420133",
       "location": "Bengaluru, Karnataka, India",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:43:52.315Z",
       "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS/Android, performance. Open the original listing for the full job description and requirements.",
+      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, performance. Open the original listing for the full job description and requirements.",
       "email": null
     },
     {
@@ -101,6 +104,7 @@
       "url": "https://jobs.lever.co/getwingapp/423dee1e-a28c-4013-b2f6-ef2726170909/apply",
       "location": "Manila, Philippines, New Delhi, India, Dhaka, Bangladesh",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:43:52.315Z",
       "remote": true,
       "description": "Topics mentioned in the employer listing: React Native. Open the original listing for the full job description and requirements.",
@@ -114,9 +118,10 @@
       "url": "https://job-boards.greenhouse.io/bitgo/jobs/8879340002",
       "location": "India",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:39:00Z",
       "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS/Android, performance, automated testing. Open the original listing for the full job description and requirements.",
+      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, testing, performance. Open the original listing for the full job description and requirements.",
       "email": null
     },
     {
@@ -127,9 +132,10 @@
       "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4483863008",
       "location": "Bengaluru",
       "postedAt": null,
+      "postedHasTime": false,
       "firstSeen": "2026-12-17T19:39:00Z",
       "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, WebSockets, performance, 3D UI. Open the original listing for the full job description and requirements.",
+      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, WebSocket, performance. Open the original listing for the full job description and requirements.",
       "email": null
     }
   ]
