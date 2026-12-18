@@ -11,7 +11,7 @@ npm test
 npm start
 ```
 
-Open http://localhost:8080. Pull real listings with `npm run refresh` (Node 24 with network access). The preview ships with a real snapshot collected from the feeds. Listings without an employer date are not labelled as newly posted. The list uses employer-hosted Greenhouse, Lever and Ashby boards configured in `scripts/feeds.mjs`, not every employer using those services. The remote toggle means remote as listed, not universal eligibility. Always check the original role.
+Open http://localhost:8080. Pull real listings with `npm run refresh` (Node 24 with network access). The preview ships with a real snapshot collected from the feeds. Listings without an employer date are not labelled as newly posted. The feed uses selected Greenhouse, Lever and Ashby company boards, plus India-eligible remote mobile roles from [Himalayas](https://himalayas.app/). Himalayas supplies an update date, not a posting date. LinkedIn, Naukri and Instahyre shortcuts open external searches; Jobday does not import their results. The remote toggle means remote as listed, not universal eligibility. Always check the original role.
 
 ## Drafting and privacy
 
@@ -19,6 +19,6 @@ Only job descriptions with an explicit application email get a Draft Email butto
 
 ## GitHub Pages
 
-This repo includes a public website served from the `docs/` folder. The two-hour schedule is not active yet. To enable it once workflow write access is available, put `deployment/pages.yml.example` at `.github/workflows/pages.yml`, switch Settings → Pages to GitHub Actions, set Actions variable `ENABLE_JOBDAY_DEPLOY` to `true`, and run the workflow manually. The public site links to employers for their original descriptions.
+The public GitHub Pages site is deployed from `site/` by the existing GitHub Actions workflow, scheduled every two hours in UTC. Scheduled runs can be delayed; check the “Last checked” timestamp and Actions history.
 
 No personal résumé or credentials are included. Browsers save bookmarks locally and can generate an unsent email file; Jobday does not send email.

@@ -2,9 +2,11 @@ import {safeEmail,safeUrl} from '../site/model.js';
 export const boards=[
  ['Greenhouse','bitgo','BitGo'],['Greenhouse','skildai-careers','Skild AI'],['Greenhouse','techgrovebybanyansoftware','TechGrove by Banyan Software'],['Greenhouse','skillzinc','Skillz'],
  ['Lever','getwingapp','Wing Assistant'],['Lever','100ms','100ms'],['Lever','brillio-2','Brillio'],
- ['Ashby','ande','Ande'],['Ashby','Weave','Weave'],['Ashby','sycamore','Sycamore']
+ ['Ashby','ande','Ande'],['Ashby','Weave','Weave'],['Ashby','sycamore','Sycamore'],
+ ['Himalayas','india','Himalayas']
 ];
 export function endpoint([provider,slug]){
+ if(provider==='Himalayas')return 'https://himalayas.app/jobs/api/search?q=react%20native&country=IN&sort=recent&ai_training=hide';
  const s=encodeURIComponent(slug);
  return {Greenhouse:'https://boards-api.greenhouse.io/v1/boards/'+s+'/jobs?content=true',Lever:'https://api.lever.co/v0/postings/'+s+'?mode=json',Ashby:'https://api.ashbyhq.com/posting-api/job-board/'+s}[provider];
 }
@@ -25,6 +27,7 @@ export function hiringEmail(text) {
 const date=v=>v&&Number.isFinite(+new Date(v))?new Date(v).toISOString():null;
 export function normalize(board,json,seen,now){
  const [provider,slug,company]=board;
+ if(provider==='Himalayas')return normalizeHimalayas(json,seen,now);
  const entries=provider==='Lever'?json:json?.jobs;
  if(!Array.isArray(entries))throw Error('Unexpected source response');
  return entries.flatMap(j=>{
@@ -43,13 +46,31 @@ export function normalize(board,json,seen,now){
    return [{id:key,title,company,provider,url,location,postedAt,postedHasTime,firstSeen:seen.get(key)??now,remote:/^remote$/i.test(j.workplaceType??'')||/\bremote\b/i.test(location),description:description.slice(0,3800),email:hiringEmail(description)}];
  });
 }
+function normalizeHimalayas(json,seen,now){
+ if(!Array.isArray(json?.jobs))throw Error('Unexpected Himalayas response');
+ return json.jobs.flatMap(j=>{
+   const regions=j.locationRestrictions;
+   const zones=j.timezoneRestrictions;
+   if(!Array.isArray(regions)||(regions.length&&!regions.includes('India')))return [];
+   if(Array.isArray(zones)&&zones.length&&!zones.some(t=>Number(t)===5.5))return [];
+   const title=plain(j.title??''), company=plain(j.companyName??''), description=plain(j.description??j.excerpt??'');
+   const url=safeUrl(j.applicationLink);
+   if(!title||!company||!url||new URL(url).hostname!=='himalayas.app'||typeof j.guid!=='string'||!j.guid)return [];
+   if(!/\breact[\s.\-]*native\b/i.test(title)&&!(/\b(?:mobile|iOS|Android)\b/i.test(title)&&/\breact[\s.\-]*native\b/i.test(description)))return [];
+   const expiresAt=Number.isFinite(j.expiryDate)&&j.expiryDate>0?date(j.expiryDate*1000):null;
+   if(expiresAt&&expiresAt<=now)return [];
+   const updatedAt=Number.isFinite(j.pubDate)&&j.pubDate>0?date(j.pubDate*1000):null;
+   const id='himalayas:india:'+j.guid;
+   return [{id,title,company,provider:'Himalayas',url,location:regions.length?'India eligible':'Worldwide · India eligible',postedAt:null,postedHasTime:false,updatedAt,expiresAt,firstSeen:seen.get(id)??now,remote:true,description:description.slice(0,3800),email:null}];
+ });
+}
 export function deduplicate(jobs) {
- const seen=new Set();
+ const seen=new Set(), ids=new Set();
  const key=v=>String(v??'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
  return jobs.filter(j=>{
    const detail=key(j.description).slice(0,195);
    const fingerprint=detail.length<180?j.id:[key(j.company),key(j.title),key(j.location),detail].join('|');
-   if(seen.has(fingerprint))return false;
-   seen.add(fingerprint);return true;
+   if(ids.has(j.id)||seen.has(fingerprint))return false;
+   ids.add(j.id);seen.add(fingerprint);return true;
  });
 }

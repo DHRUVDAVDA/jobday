@@ -15,6 +15,7 @@ export function postingDateLabel(j,now=new Date()){
       : '';
     return clock?label+' · '+clock:label;
   }
+  if(j.updatedAt && dayIndia(j.updatedAt))return dayIndia(j.updatedAt)===today?'Updated today':'Updated '+dateText(j.updatedAt);
   if(j.firstSeen && dayIndia(j.firstSeen))return dayIndia(j.firstSeen)===today?'First seen today':'First seen '+dateText(j.firstSeen);
   return 'Posting date not listed';
 }

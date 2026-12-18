@@ -11,7 +11,7 @@ function details(j){
   const box=$('detail');box.replaceChildren(el('p',j.provider,'eyebrow'));
   const title=el('h2',j.title);title.id='job-title';
   box.append(title,el('p',j.company+' · '+j.location,'muted'),el('p',postingDateLabel(j),'tag'),el('p',j.description||'See the original listing for the full description.','detail-text'));
-  const actions=el('div','','actions');actions.append(link('Apply on company site ↗',j.url,'button primary'));
+  const actions=el('div','','actions');actions.append(link(j.provider==='Himalayas'?'View on Himalayas ↗':'Apply on company site ↗',j.url,'button primary'));
   if(safeEmail(j.email)){actions.append(btn('Draft email',()=>{$('job-dialog').close();draft(j)}));box.append(el('p','Application email: '+j.email,'muted'))}
   box.append(actions);$('job-dialog').showModal();
 }
@@ -23,7 +23,7 @@ function draft(j){
 function card(j){
   const c=el('article','','card');const top=el('div','','row');top.append(el('span',j.company.charAt(0),'monogram'),el('span',j.provider,'tag'));
   c.append(top,el('h3',j.title),el('p',j.company+' · '+j.location,'muted'),el('p',postingDateLabel(j)+(j.remote?' · Remote':''),'muted'));
-  const actions=el('div','','actions');actions.append(link('Apply ↗',j.url,'button primary'),btn('Details',()=>details(j)));
+  const actions=el('div','','actions');actions.append(link(j.provider==='Himalayas'?'View on Himalayas ↗':'Apply ↗',j.url,'button primary'),btn('Details',()=>details(j)));
   if(safeEmail(j.email))actions.append(btn('Draft email',()=>draft(j)));
   const save=btn(saved.has(j.id)?'Saved ✓':'Save',()=>{if(saved.has(j.id))saved.delete(j.id);else saved.add(j.id);persist();if(filter==='saved')render();else{save.textContent=saved.has(j.id)?'Saved ✓':'Save';save.setAttribute('aria-pressed',saved.has(j.id));}});
   save.setAttribute('aria-label','Save '+j.title+' at '+j.company);save.setAttribute('aria-pressed',saved.has(j.id));actions.append(save);c.append(actions);return c;

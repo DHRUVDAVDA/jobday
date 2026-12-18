@@ -40,3 +40,14 @@ test('only verified posting times show a clock, converted to IST',()=>{
  assert.equal(postingDateLabel(dateOnly,new Date(now)),'Posted today');
  assert.equal(postingDateLabel(unknown,new Date(now)),'First seen today');
 });
+test('Himalayas accepts India and worldwide roles without inventing dates or email',()=>{
+ const b=['Himalayas','india','Himalayas'];
+ const base={title:'React Native Developer',companyName:'Sample',guid:'test-job',description:'Email your CV to jobs@example.com',applicationLink:'https://himalayas.app/companies/sample/jobs/native',locationRestrictions:['India'],timezoneRestrictions:[5.5],pubDate:Date.parse(now)/1000,expiryDate:Date.parse('2027-01-01')/1000};
+ const [j]=normalize(b,{jobs:[base]},seen,now);
+ assert.equal(j.postedAt,null);assert.equal(j.updatedAt,new Date(now).toISOString());assert.equal(j.email,null);assert.equal(j.remote,true);
+ assert.equal(postingDateLabel(j,new Date(now)),'Updated today');
+ assert.deepEqual(filterJobs([j],'','today',new Set(),new Date(now)),[]);
+ assert.equal(filterJobs([j],'','india',new Set(),new Date(now)).length,1);
+ assert.equal(normalize(b,{jobs:[{...base,locationRestrictions:[],timezoneRestrictions:[]}]},seen,now).length,1);
+ assert.equal(normalize(b,{jobs:[{...base,locationRestrictions:['US']},{...base,timezoneRestrictions:[-5]},{...base,expiryDate:1},{...base,title:'Backend Engineer'},{...base,applicationLink:'https://example.com/other'}]},seen,now).length,0);
+});
