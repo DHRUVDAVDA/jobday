@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-19T18:53:08.063Z",
+  "generatedAt": "2026-12-19T23:36:18.180Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -59,6 +59,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:india:https://himalayas.app/companies/osos-private-limited/jobs/react-native-developer-intern",
+      "title": "React Native Developer Intern",
+      "company": "OSOS Private Limited",
+      "provider": "Himalayas",
+      "url": "https://himalayas.app/companies/osos-private-limited/jobs/react-native-developer-intern?utm_source=api",
+      "location": "India eligible",
+      "postedAt": null,
+      "postedHasTime": false,
+      "updatedAt": "2026-12-19T19:31:21.000Z",
+      "expiresAt": "2027-01-17T10:38:10.000Z",
+      "firstSeen": "2026-12-19T23:36:18.180Z",
+      "remote": true,
+      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
+      "email": null
+    },
     {
       "id": "himalayas:india:https://himalayas.app/companies/connexr-solutions/jobs/software-engineer-react-native-developer",
       "title": "Software Engineer - React Native Developer",
@@ -170,22 +186,6 @@
       "postedHasTime": false,
       "updatedAt": "2026-12-15T19:30:55.000Z",
       "expiresAt": "2027-01-13T21:27:39.000Z",
-      "firstSeen": "2026-12-18T19:22:43.860Z",
-      "remote": true,
-      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
-      "email": null
-    },
-    {
-      "id": "himalayas:india:https://himalayas.app/companies/clera/jobs/senior-mobile-engineer",
-      "title": "Senior Mobile Engineer",
-      "company": "Clera",
-      "provider": "Himalayas",
-      "url": "https://himalayas.app/companies/clera/jobs/senior-mobile-engineer?utm_source=api",
-      "location": "Worldwide · India eligible",
-      "postedAt": null,
-      "postedHasTime": false,
-      "updatedAt": "2026-12-13T00:01:21.000Z",
-      "expiresAt": "2027-02-11T00:01:21.000Z",
       "firstSeen": "2026-12-18T19:22:43.860Z",
       "remote": true,
       "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
