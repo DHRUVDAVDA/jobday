@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-23T02:57:27.177Z",
+  "generatedAt": "2026-12-23T11:52:17.880Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -119,20 +119,6 @@
       "firstSeen": "2026-12-17T19:43:52.315Z",
       "remote": false,
       "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, testing, performance. Open the original listing for the full job description and requirements.",
-      "email": null
-    },
-    {
-      "id": "greenhouse:skillzinc:8420133",
-      "title": "Senior Software Engineer - FE (React Native)",
-      "company": "Skillz",
-      "provider": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/skillzinc/jobs/8420133",
-      "location": "Bengaluru, Karnataka, India",
-      "postedAt": null,
-      "postedHasTime": false,
-      "firstSeen": "2026-12-17T19:43:52.315Z",
-      "remote": false,
-      "description": "Topics mentioned in the employer listing: React Native, TypeScript, iOS, Android, performance. Open the original listing for the full job description and requirements.",
       "email": null
     },
     {
