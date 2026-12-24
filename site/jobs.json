@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-24T09:28:04.776Z",
+  "generatedAt": "2026-12-24T17:27:47.598Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -59,6 +59,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:india:https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile",
+      "title": "Software Engineer (Mobile)",
+      "company": "Revercorp Nigeria Ltd",
+      "provider": "Himalayas",
+      "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api",
+      "location": "Worldwide · India eligible",
+      "postedAt": null,
+      "postedHasTime": false,
+      "updatedAt": "2026-12-24T16:04:42.000Z",
+      "expiresAt": "2027-02-22T16:04:41.000Z",
+      "firstSeen": "2026-12-24T17:27:47.598Z",
+      "remote": true,
+      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
+      "email": null
+    },
     {
       "id": "himalayas:india:https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106",
       "title": "Senior Mobile Engineer",
