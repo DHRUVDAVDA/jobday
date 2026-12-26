@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-25T21:38:43.926Z",
+  "generatedAt": "2026-12-26T02:39:47.858Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -35,8 +35,7 @@
     {
       "provider": "Lever",
       "slug": "brillio-2",
-      "company": "Brillio",
-      "error": true
+      "company": "Brillio"
     },
     {
       "provider": "Ashby",
