@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-27T06:38:45.311Z",
+  "generatedAt": "2026-12-27T14:01:42.438Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -478,22 +478,6 @@
       "postedHasTime": false,
       "updatedAt": "2026-11-19T17:51:02.000Z",
       "expiresAt": "2027-01-26T01:37:46.000Z",
-      "firstSeen": "2026-12-18T19:22:43.860Z",
-      "remote": true,
-      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
-      "email": null
-    },
-    {
-      "id": "himalayas:india:https://himalayas.app/companies/icorepioneer/jobs/react-native-developer",
-      "title": "React Native Developer",
-      "company": "iCore",
-      "provider": "Himalayas",
-      "url": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer?utm_source=api",
-      "location": "India eligible",
-      "postedAt": null,
-      "postedHasTime": false,
-      "updatedAt": "2026-11-19T17:02:40.000Z",
-      "expiresAt": "2026-12-27T12:03:30.000Z",
       "firstSeen": "2026-12-18T19:22:43.860Z",
       "remote": true,
       "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
