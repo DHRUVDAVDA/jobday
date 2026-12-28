@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-28T07:28:38.580Z",
+  "generatedAt": "2026-12-28T19:27:55.834Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -462,22 +462,6 @@
       "postedHasTime": false,
       "updatedAt": "2026-11-20T16:55:56.000Z",
       "expiresAt": "2027-01-19T16:55:56.000Z",
-      "firstSeen": "2026-12-18T19:22:43.860Z",
-      "remote": true,
-      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
-      "email": null
-    },
-    {
-      "id": "himalayas:india:https://himalayas.app/companies/semidot-infotech/jobs/ios-developer",
-      "title": "IOS Developer",
-      "company": "SemiDot Infotech",
-      "provider": "Himalayas",
-      "url": "https://himalayas.app/companies/semidot-infotech/jobs/ios-developer?utm_source=api",
-      "location": "India eligible",
-      "postedAt": null,
-      "postedHasTime": false,
-      "updatedAt": "2026-11-19T18:15:26.000Z",
-      "expiresAt": "2026-12-28T17:05:57.000Z",
       "firstSeen": "2026-12-18T19:22:43.860Z",
       "remote": true,
       "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
