@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-27T19:12:08.278Z",
+  "generatedAt": "2026-12-28T00:19:25.321Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -30,14 +30,12 @@
     {
       "provider": "Lever",
       "slug": "100ms",
-      "company": "100ms",
-      "error": true
+      "company": "100ms"
     },
     {
       "provider": "Lever",
       "slug": "brillio-2",
-      "company": "Brillio",
-      "error": true
+      "company": "Brillio"
     },
     {
       "provider": "Ashby",
@@ -61,6 +59,22 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:india:https://himalayas.app/companies/icorepioneer/jobs/react-native-developer",
+      "title": "React Native Developer",
+      "company": "iCore",
+      "provider": "Himalayas",
+      "url": "https://himalayas.app/companies/icorepioneer/jobs/react-native-developer?utm_source=api",
+      "location": "India eligible",
+      "postedAt": null,
+      "postedHasTime": false,
+      "updatedAt": "2026-12-27T19:30:41.000Z",
+      "expiresAt": "2027-01-25T07:22:06.000Z",
+      "firstSeen": "2026-12-28T00:19:25.321Z",
+      "remote": true,
+      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
+      "email": null
+    },
     {
       "id": "himalayas:india:https://himalayas.app/companies/photon-interactive-uk-limited/jobs/fe-developer-react-native-offshore-chennai",
       "title": "FE Developer - React Native | Offshore | Chennai",
