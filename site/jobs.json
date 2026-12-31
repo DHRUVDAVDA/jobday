@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2026-12-31T18:15:16.706Z",
+  "generatedAt": "2026-12-31T23:55:25.886Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -151,22 +151,6 @@
       "updatedAt": "2026-12-24T16:04:42.000Z",
       "expiresAt": "2027-02-22T16:04:41.000Z",
       "firstSeen": "2026-12-24T17:27:47.598Z",
-      "remote": true,
-      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
-      "email": null
-    },
-    {
-      "id": "himalayas:india:https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106",
-      "title": "Senior Mobile Engineer",
-      "company": "Clera",
-      "provider": "Himalayas",
-      "url": "https://himalayas.app/companies/clera/jobs/senior-mobile-engineer-3075520106?utm_source=api",
-      "location": "Worldwide · India eligible",
-      "postedAt": null,
-      "postedHasTime": false,
-      "updatedAt": "2026-12-21T00:12:00.000Z",
-      "expiresAt": "2027-02-19T00:12:00.000Z",
-      "firstSeen": "2026-12-21T06:26:01.114Z",
       "remote": true,
       "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
       "email": null
