@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2027-01-01T07:41:39.507Z",
+  "generatedAt": "2027-01-01T16:56:27.784Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -25,7 +25,8 @@
     {
       "provider": "Lever",
       "slug": "getwingapp",
-      "company": "Wing Assistant"
+      "company": "Wing Assistant",
+      "error": true
     },
     {
       "provider": "Lever",
@@ -350,22 +351,6 @@
       "postedHasTime": false,
       "updatedAt": "2026-12-10T19:32:42.000Z",
       "expiresAt": "2027-01-09T10:30:10.000Z",
-      "firstSeen": "2026-12-18T19:22:43.860Z",
-      "remote": true,
-      "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
-      "email": null
-    },
-    {
-      "id": "himalayas:india:https://himalayas.app/companies/photon/jobs/fe-developer-react-native-offshore-chennai",
-      "title": "FE Developer - React Native | Offshore | Chennai",
-      "company": "Photon",
-      "provider": "Himalayas",
-      "url": "https://himalayas.app/companies/photon/jobs/fe-developer-react-native-offshore-chennai?utm_source=api",
-      "location": "India eligible",
-      "postedAt": null,
-      "postedHasTime": false,
-      "updatedAt": "2026-12-02T16:51:34.000Z",
-      "expiresAt": "2027-01-31T16:51:34.000Z",
       "firstSeen": "2026-12-18T19:22:43.860Z",
       "remote": true,
       "description": "Remote role sourced from Himalayas. Check the source for current eligibility, requirements and how to apply.",
