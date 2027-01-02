@@ -1,6 +1,6 @@
 {
   "mode": "feed",
-  "generatedAt": "2027-01-01T16:56:27.784Z",
+  "generatedAt": "2027-01-02T00:15:01.136Z",
   "sourceStatus": [
     {
       "provider": "Greenhouse",
@@ -25,8 +25,7 @@
     {
       "provider": "Lever",
       "slug": "getwingapp",
-      "company": "Wing Assistant",
-      "error": true
+      "company": "Wing Assistant"
     },
     {
       "provider": "Lever",
